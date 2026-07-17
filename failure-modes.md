@@ -4,7 +4,7 @@ Across 360 rounds of novel continuation (nine models × two books × 20 consecut
 
 All three patterns are **cumulative**: invisible in a one-shot demo, unmistakable after enough consecutive rounds. This is why one-shot creative-writing benchmarks never see them — the loop needs rounds to build up. It is also why the taxonomy is arguably more durable than any ranking table: model versions reshuffle placements, but these are structural failure shapes of autoregressive continuation under self-fed context.
 
-Source write-ups: [Three Ways LLMs Fail at Long Fiction](https://foreverse.app/blog/three-ways-llms-fail-long-fiction) (en), with corroborating detail in the [fantasy arena](https://foreverse.app/zh/blog/which-model-clones-your-novel-style), the [palace arena](https://foreverse.app/zh/blog/nine-llms-continue-zhenhuan) and the [style-drift study](https://foreverse.app/zh/blog/ai-continuation-style-drift).
+Source write-ups: [Three Ways LLMs Fail at Long Fiction](https://foreverse.app/blog/three-ways-llms-fail-long-fiction) (en), with corroborating detail in the [fantasy arena](https://foreverse.app/blog/which-model-clones-your-novel-style), the [palace arena](https://foreverse.app/zh/blog/nine-llms-continue-zhenhuan) (zh) and the [style-drift study](https://foreverse.app/zh/blog/ai-continuation-style-drift) (zh).
 
 ---
 

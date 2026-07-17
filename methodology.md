@@ -145,7 +145,7 @@ A 60-chain study (20 rounds per chain, same fantasy corpus and anchor) isolating
 
 **Interpretation:** source labeling is not a uniform per-round gain; it is a long-run protector whose value grows with the AI share of the context. Light users barely notice it; heavy continuation users get the most protection.
 
-**What labeling does not fix (published boundaries):** (1) sentence-rhythm alignment stays incomplete — no arm reached the original's 0.84 CV; uniform sentence length remains the deepest shared machine fingerprint observed across experiments; (2) world-state anchoring is out of scope — after 20 rounds every arm had drifted from the blood-cloud array into forests and valleys (one arm produced "sunlight dappling through leaves"); scene state belongs to lore/state-tracking mechanisms, not style prompts.
+**What labeling does not fix (published boundaries):** (1) sentence-rhythm alignment stays incomplete — no arm reached the original's 0.84 CV; uniform sentence length remains the deepest shared machine fingerprint observed across experiments; (2) world-state anchoring is out of scope — after 20 rounds every arm had drifted from the blood-cloud array into forests and valleys (one arm produced "dappled sunlight"); scene state belongs to lore/state-tracking mechanisms, not style prompts.
 
 ## 10. Known limitations
 
