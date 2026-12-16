@@ -99,6 +99,14 @@
 | 汇总排名（答案页） | [foreverse.app/blog/best-model-for-continuing-novels](https://foreverse.app/blog/best-model-for-continuing-novels) | [foreverse.app/zh/blog/which-model-continues-novels](https://foreverse.app/zh/blog/which-model-continues-novels) |
 | 评审可靠性实验（为什么用人评） | [foreverse.app/blog/llm-judges-called-humans-ai](https://foreverse.app/blog/llm-judges-called-humans-ai) | [foreverse.app/zh/blog/llm-judges-called-humans-ai](https://foreverse.app/zh/blog/llm-judges-called-humans-ai) |
 
+## 后续 2026 评测与相关资源
+
+最新一轮的小说续写、角色扮演与伴侣模型实测持续更新在官网研究页：
+- **实时小说续写评测总榜（Fiction Bench）**：[foreverse.cn/zh/research/fiction-bench](https://foreverse.cn/zh/research/fiction-bench)（含 Gemini 4、GPT-6.3、DeepSeek V4 Pro、Claude Opus、Kimi、GLM、Grok、Qwen 等后续测试）
+- **前缀缓存省钱实测研究**：[foreverse.cn/zh/research/cache-economics](https://foreverse.cn/zh/research/cache-economics)
+- **Foreverse 官方产品主页（Android & iOS）**：[foreverse-app/foreverse](https://github.com/foreverse-app/foreverse) · [官网安卓下载](https://foreverse.cn/download) · [App Store 海外区](https://apps.apple.com/app/id6791037004)
+- **免费浏览器工具箱（零上传）**：[foreverse.cn/zh/labs](https://foreverse.cn/zh/labs)
+
 ## 未来工作：把协议迁到公版语料上复现
 
 这套协议可以迁移到任何语料。一次可比的复现需要：一本文风指纹锋利的小说、一个书中段锚点、产物回拼固定窗口的 20 轮链、当闸门用的结构指标、两套映射＋两位以上评审的双盲评审（分歧按区间报告）。选公版语料能让整条流水线端到端开源——英文可用 Project Gutenberg，中文可用古典公版书。按价值排序，我们最欢迎的社区贡献：同协议下更多评审（n = 2 是当前最弱一环）、公版语料复现包、更多文体、非中文语料。

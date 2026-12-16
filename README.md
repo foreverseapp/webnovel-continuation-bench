@@ -99,6 +99,14 @@ Every number, ranking and reviewer quote in this repository is copied from these
 | Consolidated rankings (answer pages) | [foreverse.app/blog/best-model-for-continuing-novels](https://foreverse.app/blog/best-model-for-continuing-novels) | [foreverse.app/zh/blog/which-model-continues-novels](https://foreverse.app/zh/blog/which-model-continues-novels) |
 | Judge-reliability study (why human judges) | [foreverse.app/blog/llm-judges-called-humans-ai](https://foreverse.app/blog/llm-judges-called-humans-ai) | [foreverse.app/zh/blog/llm-judges-called-humans-ai](https://foreverse.app/zh/blog/llm-judges-called-humans-ai) |
 
+## Newer 2026 Evaluations & Related Resources
+
+We continue publishing updated fiction, roleplay, and companion model evaluations on the live research hub:
+- **Live Fiction Bench Leaderboard**: [foreverse.app/research/fiction-bench](https://foreverse.app/research/fiction-bench) (including Gemini 4, GPT-6.3, DeepSeek V4 Pro, Claude Opus, Kimi, GLM, Grok, and Qwen evaluations)
+- **Prefix Cache Economics Study**: [foreverse.app/research/cache-economics](https://foreverse.app/research/cache-economics)
+- **Foreverse Official App Hub (Android & iOS)**: [foreverse-app/foreverse](https://github.com/foreverse-app/foreverse) · [App Store](https://apps.apple.com/app/id6791037004) · [Google Play](https://play.google.com/store/apps/details?id=app.foreverse.android)
+- **Free Browser Writing & Card Tools**: [foreverse.app/labs](https://foreverse.app/labs) · [MIT Character Card CLI (`character-card-tools`)](https://github.com/foreverse-app/character-card-tools)
+
 ## Future work: replicate this on a public-domain corpus
 
 The protocol transfers to any corpus. A comparable replication needs: a novel with a sharp stylistic fingerprint, a mid-book anchor, 20-round chains with output fed back into a fixed window, structure metrics as gates, and a double-blind two-mapping review with two or more reviewers, reporting disagreements as ranges. Public-domain candidates make the whole pipeline shareable end to end — Project Gutenberg novels in English, or pre-modern Chinese classics. Contributions we would find most valuable, roughly in order: more reviewers over the same protocol (n = 2 is our weakest link), a public-domain replication package, additional genres, and non-Chinese corpora.
